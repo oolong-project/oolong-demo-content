@@ -1,0 +1,18 @@
+uuid: 59f75131-2da4-469d-b2bc-8c0c2424e91f
+component: d100a8e9-a7d5-4ce3-9376-05460a038224
+version: 2.54.0
+createdDate: '2026-11-08T10:59:26Z'
+releaseDate: '2026-11-08T10:59:26Z'
+preRelease: false
+identifiers:
+  - idType: PURL
+    idValue: pkg:oci/git@sha256:6a1fdb962814ca11508ca8d1bab94375b5b7ac4e4a9a40981c29fc32c02f095d?repository_url=index.docker.io%2Falpine%2Fgit
+distributions:
+  - distributionId: 382153a1-0b43-40f2-8193-712885a5cfdc
+    description: Container image docker.io/alpine/git:2.54.0 (OCI image index), the chart's Git pod
+    identifiers:
+      - idType: PURL
+        idValue: pkg:oci/git@sha256:6a1fdb962814ca11508ca8d1bab94375b5b7ac4e4a9a40981c29fc32c02f095d?repository_url=index.docker.io%2Falpine%2Fgit
+    checksums:
+      - algType: SHA-256
+        algValue: 6a1fdb962814ca11508ca8d1bab94375b5b7ac4e4a9a40981c29fc32c02f095d

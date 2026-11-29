@@ -1,0 +1,24 @@
+uuid: 8906003d-cea5-4eb7-93a1-7bf24adf5d62
+version: 1
+name: oolong-chart-0.1.4-sbom
+type: BOM
+createdDate: '2026-11-29T13:22:00Z'
+distributionIds:
+  - b11251de-b54d-4322-9cd4-6ab3672c662c
+formats:
+  - mediaType: application/vnd.cyclonedx+json
+    description: CycloneDX 1.7, generated with cdxgen 13.8.0
+    url: https://raw.githubusercontent.com/oolong-project/oolong-demo-content/00e76e9be9d540245e85ca24b5e4e951665e693b/sbom/oolong/26.11.11/oolong-chart-0.1.4.cdx.json
+    checksums:
+      - algType: SHA-256
+        algValue: 8dfb7c573e894b21a659bdaf75111bf8e16623a7be03f0a3b617d04f39bf956a
+      - algType: SHA-512
+        algValue: 456230910f5123bd236e549e24b41710642a5c3373da825865e88b4b2b049677e35f3a8255cbcf3ac7012d5f07d893d747305c6c088af5f9ad428f4a41b7e554
+  - mediaType: application/spdx+json
+    description: SPDX 3.0.1 JSON-LD, generated with cdxgen 13.8.0
+    url: https://raw.githubusercontent.com/oolong-project/oolong-demo-content/00e76e9be9d540245e85ca24b5e4e951665e693b/sbom/oolong/26.11.11/oolong-chart-0.1.4.spdx.json
+    checksums:
+      - algType: SHA-256
+        algValue: ce0ce47e0374794bebf521e16fee71cdd5f2849d27dc93aba03b3f8987f4c126
+      - algType: SHA-512
+        algValue: e44b4176266dc6492c90c639e104b1b35b4a76b5ba5a2b65ced7c040a7880b58162af3351d9d21d1d4b54b8d8e03c15bbb0b1f0e2c571d181ee3f008db242ea2
