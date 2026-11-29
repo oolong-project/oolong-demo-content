@@ -1,0 +1,18 @@
+uuid: 2ba93e6b-d5b7-4b04-8151-9a97703d53c4
+component: a8d80413-eefe-4351-bcbe-404a0b9b70ec
+version: 26.11.3
+createdDate: '2026-11-13T15:54:25Z'
+releaseDate: '2026-11-13T15:54:25Z'
+preRelease: false
+identifiers:
+  - idType: PURL
+    idValue: pkg:oci/oolong-server@sha256:a8992cafc430519fc0a351f56322a1ad9a272ad02fa749b6fc0db379891273a7?repository_url=registry.rearmhq.com%2Flibrary%2Foolong-server
+distributions:
+  - distributionId: aef7c3bd-7979-4286-ab21-947f478cdf78
+    description: Container image registry.rearmhq.com/library/oolong-server:26.11.3 (OCI image index)
+    identifiers:
+      - idType: PURL
+        idValue: pkg:oci/oolong-server@sha256:a8992cafc430519fc0a351f56322a1ad9a272ad02fa749b6fc0db379891273a7?repository_url=registry.rearmhq.com%2Flibrary%2Foolong-server
+    checksums:
+      - algType: SHA-256
+        algValue: a8992cafc430519fc0a351f56322a1ad9a272ad02fa749b6fc0db379891273a7

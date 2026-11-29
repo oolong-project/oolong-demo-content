@@ -1,0 +1,114 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.7",
+  "serialNumber": "urn:uuid:330fb18c-8b1c-410a-ad86-1096f98f4e10",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-11-29T13:22:01Z",
+    "tools": {
+      "components": [
+        {
+          "group": "@cdxgen",
+          "name": "cdxgen",
+          "version": "13.8.0",
+          "purl": "pkg:npm/%40cdxgen/cdxgen@13.8.0",
+          "type": "application",
+          "bom-ref": "pkg:npm/@cdxgen/cdxgen@13.8.0",
+          "publisher": "OWASP Foundation",
+          "authors": [
+            {
+              "name": "OWASP Foundation"
+            }
+          ]
+        }
+      ]
+    },
+    "authors": [
+      {
+        "name": "OWASP Foundation"
+      }
+    ],
+    "lifecycles": [
+      {
+        "phase": "pre-build"
+      }
+    ],
+    "component": {
+      "group": "",
+      "name": "oolong",
+      "version": "0.1.4",
+      "type": "application",
+      "bom-ref": "pkg:application/oolong@0.1.4",
+      "purl": "pkg:oci/oolong@sha256:e1cdac0ed0c05dd4fba2a348da2ccb963dfbe31070b2f2bddfc6c1fc4fc3e3ae?repository_url=registry.rearmhq.com%2Flibrary%2Foolong",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "d7aae066a8df3e96d935b6d9c9fae59e896bdc0d7c6d0c67c45d5f90b4174862"
+        }
+      ]
+    },
+    "properties": [
+      {
+        "name": "cdx:bom:componentTypes",
+        "value": "helm"
+      }
+    ]
+  },
+  "components": [
+    {
+      "group": "",
+      "name": "oolong",
+      "version": "0.1.4",
+      "description": "A Helm chart for Oolong - a lightweight Transparency Exchange API (TEA) server",
+      "purl": "pkg:helm/oolong@0.1.4",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/oolong-project/oolong"
+        }
+      ],
+      "type": "library",
+      "bom-ref": "pkg:helm/oolong@0.1.4",
+      "tags": [
+        "api"
+      ]
+    }
+  ],
+  "dependencies": [],
+  "annotations": [
+    {
+      "bom-ref": "metadata-annotations",
+      "subjects": [
+        "pkg:application/oolong@0.1.4"
+      ],
+      "annotator": {
+        "component": {
+          "group": "@cdxgen",
+          "name": "cdxgen",
+          "version": "13.8.0",
+          "purl": "pkg:npm/%40cdxgen/cdxgen@13.8.0",
+          "type": "application",
+          "bom-ref": "pkg:npm/@cdxgen/cdxgen@13.8.0",
+          "publisher": "OWASP Foundation",
+          "authors": [
+            {
+              "name": "OWASP Foundation"
+            }
+          ]
+        }
+      },
+      "timestamp": "2026-11-29T13:22:01Z",
+      "text": "This Software Bill-of-Materials (SBOM) document was created on Sunday, November 29, 2026 with cdxgen. The data was captured during the pre-build lifecycle phase without building the application. The document describes an application named 'oolong' with version '0.1.4'."
+    }
+  ],
+  "citations": [
+    {
+      "expressions": [
+        "$.components"
+      ],
+      "attributedTo": "pkg:npm/@cdxgen/cdxgen@13.8.0",
+      "note": "Component inventory collected by cdxgen 13.8.0.",
+      "timestamp": "2026-11-29T13:22:01Z"
+    }
+  ]
+}

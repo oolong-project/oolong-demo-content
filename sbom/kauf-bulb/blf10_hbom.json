@@ -1,0 +1,167 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "serialNumber": "urn:uuid:5b04a6f0-a288-42c8-875f-dc95f92273c0",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2025-10-14T16:25:34Z",
+    "tools": {
+    },
+    "authors": [
+      {
+        "name": "Pavel Shukhman"
+      }
+    ],
+    "lifecycles": [
+      {
+        "phase": "post-build"
+      }
+    ],
+    "component": {
+      "group": "KAUF",
+      "name": "SMART BULB",
+      "version": "BLF10",
+      "type": "device",
+      "bom-ref": "kauf-smart-bulb-blf10",
+      "properties": [
+        {
+          "name": "cdx:device:certifications:US:FCC:id",
+          "value": "2AMMG-PH505"
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "bom-ref": "module-wifi-soc",
+      "type": "device",
+      "name": "Wi-Fi SoC ESP8266EX",
+      "description": "QFN Wi-Fi MCU handling connectivity and PWM control; adjacent labels TX/RX/RST/3V3.",
+      "supplier": { "name": "Espressif Systems" },
+      "properties": [
+        { "name": "cdx:device:function", "value": "wireless-mcu" },
+        { "name": "interfaces-uart", "value": "present (TX/RX pads)" },
+        { "name": "supplyVoltage", "value": "3.3V" }
+      ]
+    },
+    {
+      "bom-ref": "subsys-rf-antenna",
+      "type": "device",
+      "name": "2.4 GHz coil antenna",
+      "description": "Spring antenna for 2.4 GHz Wi-Fi.",
+      "properties": [
+        { "name": "cdx:device:function", "value": "antenna" },
+        { "name": "frequencyRange", "value": "2.4 GHz ISM band" }
+      ]
+    },
+    {
+      "bom-ref": "power-reg-33",
+      "type": "device",
+      "name": "3.3 V regulator / power section",
+      "description": "Local regulation from LED driver supply to 3.3 V rail; includes passives (e.g., '330' resistor) and capacitors.",
+      "properties": [
+        { "name": "cdx:device:function", "value": "power-regulation" },
+        { "name": "outputVoltage", "value": "3.3V" }
+      ]
+    },
+    {
+      "bom-ref": "driver-led-driver-ic",
+      "type": "device",
+      "name": "LED driver/controller IC (unconfirmed marking)",
+      "description": "SOIC/SOP device near AC/LED power domain; drives RGB+CCT channels via PWM/current control.",
+      "properties": [
+        { "name": "cdx:device:function", "value": "led-driver" }
+      ]
+    },
+    {
+      "bom-ref": "optic-led-array-rgb",
+      "type": "device",
+      "name": "RGB LED array (SMD, perimeter)",
+      "description": "Discrete RGB packages around board edge (likely 5050-class).",
+      "properties": [
+        { "name": "cdx:device:function", "value": "light-emitter" },
+        { "name": "channels", "value": "R,G,B" },
+        { "name": "cdx:device:quantity", "value": "5" }
+      ]
+    },
+    {
+      "bom-ref": "optic-led-array-cct",
+      "type": "device",
+      "name": "White LED array (CCT: warm/cool)",
+      "description": "Discrete warm-white and cool-white LEDs around perimeter.",
+      "properties": [
+        { "name": "cdx:device:function", "value": "light-emitter" },
+        { "name": "channels", "value": "WW,CW" }
+      ]
+    },
+    {
+      "bom-ref": "power-inductors",
+      "type": "device",
+      "name": "Power inductors ('4R7')",
+      "description": "Inductors in the LED power path / regulator section.",
+      "properties": [
+        { "name": "cdx:device:function", "value": "power-inductor" },
+        { "name": "inductance", "value": "4R7 marking implies ~4.7 µH typical" },
+        { "name": "cdx:device:quantity", "value": "4" }
+      ]
+    },
+    {
+      "bom-ref": "flash-puya-p25d80h",
+      "type": "device",
+      "name": "P25D80H",
+      "manufacturer": {
+        "name": "Puya Semiconductor"
+      },
+      "version": "0J1HE1G",
+      "description": "8 Mbit (1 MiB) SPI NOR Flash memory, SOP-8 package, used as external program flash for ESP8266EX.",
+      "properties": [
+        {
+          "name": "cdx:device:function",
+          "value": "non-volatile-flash-memory"
+        },
+        {
+          "name": "cdx:device:deviceType",
+          "value": "SPI NOR Flash"
+        },
+        {
+          "name": "capacity",
+          "value": "8 Mbit (1 MiB)"
+        },
+        {
+          "name": "package",
+          "value": "SOP-8"
+        },
+        {
+          "name": "voltageRange",
+          "value": "2.7 V – 3.6 V"
+        },
+        {
+          "name": "interfaces-SPI",
+          "value": "present"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "documentation",
+          "url": "https://datasheet.lcsc.com/lcsc/2006021534_PUYA--P25D80H-SSH-IT_C559199.pdf",
+          "comment": "PUYA P25D80H datasheet"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "kauf-smart-bulb-blf10",
+      "dependsOn": [
+        "module-wifi-soc",
+        "subsys-rf-antenna",
+        "power-reg-33",
+        "driver-led-driver-ic",
+        "optic-led-array-rgb",
+        "optic-led-array-cct",
+        "power-inductors",
+        "flash-puya-p25d80h"
+      ]
+    }
+  ]
+}

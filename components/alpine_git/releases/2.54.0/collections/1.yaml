@@ -1,0 +1,6 @@
+version: 1
+createdDate: '2026-11-08T10:59:26Z'
+belongsTo: COMPONENT_RELEASE
+updateReason:
+  type: INITIAL_RELEASE
+artifacts: []

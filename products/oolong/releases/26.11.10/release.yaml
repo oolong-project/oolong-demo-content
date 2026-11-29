@@ -1,0 +1,20 @@
+uuid: f62624a2-883f-4a7b-adc4-555ade6665d7
+product: 73d9c773-9f13-46a5-b228-24ebbd04f5c8
+version: 26.11.10
+createdDate: '2026-11-13T16:35:26Z'
+releaseDate: '2026-11-13T16:35:26Z'
+preRelease: false
+identifiers:
+  - idType: TEI
+    idValue: tei://oolong.demo.rearmhq.com/uuid/f62624a2-883f-4a7b-adc4-555ade6665d7
+  - idType: PURL
+    idValue: pkg:github/oolong-project/oolong@26.11.10
+  - idType: PURL
+    idValue: pkg:github/oolong-project/oolong
+components:
+  - uuid: d100a8e9-a7d5-4ce3-9376-05460a038224
+    release: 59f75131-2da4-469d-b2bc-8c0c2424e91f
+  - uuid: a8d80413-eefe-4351-bcbe-404a0b9b70ec
+    release: 2ba93e6b-d5b7-4b04-8151-9a97703d53c4
+  - uuid: 8b1cdd7b-010f-41cc-aabf-ad91d55bfd28
+    release: ac9fb077-de48-4489-802b-ab2967b3c987

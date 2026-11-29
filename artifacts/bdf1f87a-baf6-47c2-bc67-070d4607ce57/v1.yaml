@@ -8,7 +8,7 @@ distributionIds:
   - 4850a39c-d44b-5359-81e7-cca34efd9409
 formats:
   - mediaType: application/vnd.cyclonedx+json
-    url: https://raw.githubusercontent.com/taleodor/kauf-bulb-boms/bb2b6202df5e0c8a67730da86aaf39fdd9e76c05/sbom.out.1.96.cdx.json
+    url: https://raw.githubusercontent.com/oolong-project/oolong-demo-content/a2c57b19fc50d51b1c4fe11fbff1da1a7973737a/sbom/kauf-bulb/sbom.out.1.96.cdx.json
     checksums:
       - algType: SHA-256
         algValue: 265524520f9cc34da31a4622f9d93d8a3a6376e9d084d6978d8fc44b3d7b1062

@@ -1,0 +1,9 @@
+version: 2
+createdDate: '2026-11-29T13:22:00Z'
+belongsTo: COMPONENT_RELEASE
+updateReason:
+  type: ARTIFACT_ADDED
+  comment: Added artifact 15c5a2c5-ef45-4d33-9b45-7beb89c06d79
+artifacts:
+  - uuid: 15c5a2c5-ef45-4d33-9b45-7beb89c06d79
+    version: 1

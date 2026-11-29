@@ -1,0 +1,24 @@
+uuid: ceb1dba7-725e-4132-83b6-8115c83818b2
+version: 1
+name: alpine-git-2.54.0-sbom
+type: BOM
+createdDate: '2026-11-29T13:22:00Z'
+distributionIds:
+  - 382153a1-0b43-40f2-8193-712885a5cfdc
+formats:
+  - mediaType: application/vnd.cyclonedx+json
+    description: CycloneDX 1.7, generated with cdxgen 13.8.0
+    url: https://raw.githubusercontent.com/oolong-project/oolong-demo-content/00e76e9be9d540245e85ca24b5e4e951665e693b/sbom/oolong/26.11.11/alpine-git-2.54.0.cdx.json
+    checksums:
+      - algType: SHA-256
+        algValue: f826fe8efa4d5320888d816a57dce5e88a5d1e1a979b22da7d495ff4c4f98e60
+      - algType: SHA-512
+        algValue: 41956bb0a3d042168310db1d26ef06892988570d85a13dc7313dd65ed871cf2f59cc6b96db89b73dcd66b1197d5b92cac476db3b8488656aa38d06d93bd43990
+  - mediaType: application/spdx+json
+    description: SPDX 3.0.1 JSON-LD, generated with cdxgen 13.8.0
+    url: https://raw.githubusercontent.com/oolong-project/oolong-demo-content/00e76e9be9d540245e85ca24b5e4e951665e693b/sbom/oolong/26.11.11/alpine-git-2.54.0.spdx.json
+    checksums:
+      - algType: SHA-256
+        algValue: c1842ad86959ce8ec13848ffdbb120af193cbbcda2f0d2b6b6248054ff3f91a9
+      - algType: SHA-512
+        algValue: c37838c26bfa1d5ecdb319ab68c95ce4af9bab8374e9167724f16bd0954c136a85204cfb8aaa62983777ada03817e5eae90a2b32dd7aca5f9852fcd017a18803

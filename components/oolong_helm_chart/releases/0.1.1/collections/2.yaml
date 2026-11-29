@@ -1,0 +1,9 @@
+version: 2
+createdDate: '2026-11-29T15:40:00Z'
+belongsTo: COMPONENT_RELEASE
+updateReason:
+  type: ARTIFACT_ADDED
+  comment: Added artifact b923c24a-a67f-43e7-b471-30659764ec80
+artifacts:
+  - uuid: b923c24a-a67f-43e7-b471-30659764ec80
+    version: 1

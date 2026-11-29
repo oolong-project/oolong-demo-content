@@ -1,0 +1,9 @@
+version: 2
+createdDate: '2026-11-29T13:22:00Z'
+belongsTo: COMPONENT_RELEASE
+updateReason:
+  type: ARTIFACT_ADDED
+  comment: Added artifact ceb1dba7-725e-4132-83b6-8115c83818b2
+artifacts:
+  - uuid: ceb1dba7-725e-4132-83b6-8115c83818b2
+    version: 1
