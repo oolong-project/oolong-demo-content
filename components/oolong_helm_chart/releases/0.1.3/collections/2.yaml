@@ -1,0 +1,9 @@
+version: 2
+createdDate: '2026-11-29T15:40:00Z'
+belongsTo: COMPONENT_RELEASE
+updateReason:
+  type: ARTIFACT_ADDED
+  comment: Added artifact 83ec66c4-67bb-4d13-9266-153a3db5c14c
+artifacts:
+  - uuid: 83ec66c4-67bb-4d13-9266-153a3db5c14c
+    version: 1

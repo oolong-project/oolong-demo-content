@@ -1,0 +1,24 @@
+uuid: c7945ad0-284f-40c1-8886-cc041c9c5767
+product: 73d9c773-9f13-46a5-b228-24ebbd04f5c8
+version: 26.11.7
+createdDate: '2026-11-13T02:00:31Z'
+releaseDate: '2026-11-13T02:00:31Z'
+preRelease: false
+identifiers:
+  - idType: TEI
+    idValue: tei://oolong.demo.rearmhq.com/uuid/c7945ad0-284f-40c1-8886-cc041c9c5767
+  - idType: TEI
+    idValue: tei://oolong.demo.rearmhq.com/purl/cGtnOmdpdGh1Yi9vb2xvbmctcHJvamVjdC9vb2xvbmdAMjYuMTEuNw
+  - idType: TEI
+    idValue: tei://oolong.demo.rearmhq.com/purl/cGtnOmdpdGh1Yi9vb2xvbmctcHJvamVjdC9vb2xvbmc
+  - idType: PURL
+    idValue: pkg:github/oolong-project/oolong@26.11.7
+  - idType: PURL
+    idValue: pkg:github/oolong-project/oolong
+components:
+  - uuid: 8b1cdd7b-010f-41cc-aabf-ad91d55bfd28
+    release: c59259a8-92d6-49aa-a1ad-4bed142d53cb
+  - uuid: a8d80413-eefe-4351-bcbe-404a0b9b70ec
+    release: 4866412a-de57-43eb-bc43-7cf8650ab142
+  - uuid: d100a8e9-a7d5-4ce3-9376-05460a038224
+    release: 59f75131-2da4-469d-b2bc-8c0c2424e91f

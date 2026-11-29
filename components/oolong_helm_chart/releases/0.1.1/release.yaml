@@ -1,0 +1,18 @@
+uuid: c59259a8-92d6-49aa-a1ad-4bed142d53cb
+component: 8b1cdd7b-010f-41cc-aabf-ad91d55bfd28
+version: 0.1.1
+createdDate: '2026-11-13T00:08:12Z'
+releaseDate: '2026-11-13T00:08:12Z'
+preRelease: false
+identifiers:
+  - idType: PURL
+    idValue: pkg:oci/oolong@sha256:0fe1c2bceb4814afe61660d83d5e0131e08c8173068635db5b37471d7c8d8acd?repository_url=registry.rearmhq.com%2Flibrary%2Foolong
+distributions:
+  - distributionId: 21458aad-2d06-495f-af29-a4ecbe289a2b
+    description: Helm chart oci://registry.rearmhq.com/library/oolong:0.1.1 (checksum of the chart package)
+    identifiers:
+      - idType: PURL
+        idValue: pkg:oci/oolong@sha256:0fe1c2bceb4814afe61660d83d5e0131e08c8173068635db5b37471d7c8d8acd?repository_url=registry.rearmhq.com%2Flibrary%2Foolong
+    checksums:
+      - algType: SHA-256
+        algValue: fb0c324704c371a592360ca887414bed0ed0402ebfe8abc0e4093939bb60f3d1
