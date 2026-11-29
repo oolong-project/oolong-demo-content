@@ -19,6 +19,9 @@ Serve it from Oolong with the Helm chart's Git pod (`gitPod.repoUrl`), or mount 
 
 Artifacts are the published CycloneDX SBOMs and hardware BOMs. Each one is referenced by URL
 with its checksum, and linked (`distributionIds`) to the firmware images or JARs it describes.
+The Kauf Bulb BOMs are kept in this repository under `sbom/kauf-bulb/`; their URLs are pinned
+to the commit that added them, so a file can't change under its checksum. Merge changes here
+with a merge commit or rebase, not a squash, so pinned commits stay on `main`.
 
 ## Layout
 
@@ -30,6 +33,7 @@ components/<name>/component.yaml
 components/<name>/releases/<version>/release.yaml           # distributions
 components/<name>/releases/<version>/collections/<n>.yaml   # artifact revisions per collection version
 artifacts/<uuid>/v<n>.yaml                                  # one file per artifact revision
+sbom/<product>/...                                          # BOM files the artifacts point at
 ```
 
 Dates are UTC RFC 3339. Collections reference artifacts as `{uuid, version}`.
@@ -76,8 +80,8 @@ releases carry each PURL from their `purl` TEIs as a `PURL` identifier too, so t
   and `belongsTo` on collections, releases naming their product or component, a
   `distributionId` on every distribution, and `tei://` identifiers (were `urn:tei:`).
 - The two Kauf Bulb hardware BOM checksums were for CRLF copies of the files. They now match
-  the bytes served, and the `taleodor/kauf-bulb-boms` URLs are pinned to a commit so they can't
-  change under the checksum.
+  the bytes served. The Kauf Bulb BOMs, first served from `taleodor/kauf-bulb-boms`, now live
+  in this repository under `sbom/kauf-bulb/`, with URLs pinned to a commit.
 
 ## License
 
