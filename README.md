@@ -65,10 +65,8 @@ requires.
 | `tei://oolong.demo.rearmhq.com/purl/cGtnOm1hdmVuL29yZy5hcGFjaGUubG9nZ2luZy5sb2c0ai9sb2c0ai1jb3JlQDIuMjUuMA` (`pkg:maven/org.apache.logging.log4j/log4j-core@2.25.0`) | Apache Log4j2 Core 2.25.0 |
 | `tei://oolong.demo.rearmhq.com/purl/cGtnOmdpdGh1Yi9hcGFjaGUvbG9nZ2luZy1sb2c0ajI` (`pkg:github/apache/logging-log4j2`) | both Apache Log4j2 releases |
 | `tei://oolong.demo.rearmhq.com/uuid/ccbb4aaa-181e-4e1c-9c63-9cb53bfe87e5` | Oolong 26.11.11 |
-| `tei://oolong.demo.rearmhq.com/purl/cGtnOmdpdGh1Yi9vb2xvbmctcHJvamVjdC9vb2xvbmdAMjYuMTEuMTE` (`pkg:github/oolong-project/oolong@26.11.11`) | Oolong 26.11.11 |
 | `tei://oolong.demo.rearmhq.com/uuid/f62624a2-883f-4a7b-adc4-555ade6665d7` | Oolong 26.11.10 |
 | `tei://oolong.demo.rearmhq.com/uuid/c7945ad0-284f-40c1-8886-cc041c9c5767` | Oolong 26.11.7 |
-| `tei://oolong.demo.rearmhq.com/purl/cGtnOmdpdGh1Yi9vb2xvbmctcHJvamVjdC9vb2xvbmc` (`pkg:github/oolong-project/oolong`) | all three Oolong releases |
 
 With [ReARM CLI](https://github.com/relizaio/rearm-cli) 26.11.6 or later (TEA 1.0.0 client):
 
@@ -82,7 +80,8 @@ terminal.
 
 Discovery by PURL works against the server directly
 (`https://oolong.demo.rearmhq.com/v1.0.0/discovery?purl=<url-encoded PURL>`). The Log4j product
-releases carry each PURL from their `purl` TEIs as a `PURL` identifier too, so these resolve:
+releases carry each PURL from their `purl` TEIs as a `PURL` identifier too. Each Oolong release has
+a single TEI (its uuid) and PURL identifiers for discovery by PURL. These resolve:
 
 | PURL | Resolves to |
 |---|---|

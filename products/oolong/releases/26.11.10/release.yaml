@@ -7,10 +7,6 @@ preRelease: false
 identifiers:
   - idType: TEI
     idValue: tei://oolong.demo.rearmhq.com/uuid/f62624a2-883f-4a7b-adc4-555ade6665d7
-  - idType: TEI
-    idValue: tei://oolong.demo.rearmhq.com/purl/cGtnOmdpdGh1Yi9vb2xvbmctcHJvamVjdC9vb2xvbmdAMjYuMTEuMTA
-  - idType: TEI
-    idValue: tei://oolong.demo.rearmhq.com/purl/cGtnOmdpdGh1Yi9vb2xvbmctcHJvamVjdC9vb2xvbmc
   - idType: PURL
     idValue: pkg:github/oolong-project/oolong@26.11.10
   - idType: PURL
