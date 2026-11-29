@@ -6,7 +6,7 @@ releaseDate: '2025-10-30T17:02:49Z'
 preRelease: false
 identifiers:
   - idType: TEI
-    idValue: tei://oolong.demo.rearmhq.com/uuid/56567fdf-202d-4ebc-b8ec-df68d2907320
+    idValue: tei://oolong.demo.rearmhq.com/uuid/22abe949-f56d-45db-a4f4-37a1df4de14e
   - idType: TEI
     idValue: tei://oolong.demo.rearmhq.com/purl/cGtnOm1hdmVuL29yZy5hcGFjaGUubG9nZ2luZy5sb2c0ai9sb2c0ai1jb3JlQDIuMjUuMQ
   - idType: TEI
